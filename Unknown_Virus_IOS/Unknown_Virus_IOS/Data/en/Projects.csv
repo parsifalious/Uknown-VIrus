@@ -1,0 +1,73 @@
+ID,Title,Description
+P0,Limited research,"Just a simple research. Web searching, AI asking and putting it all together in a dataset."
+P1,Customer focus research,Who is your main customer? Who will benefit from your service? How can you deliver a value?
+P2,Technical focus research,How to make what you wana make? What technologies would you use? How can they work together?
+P3,Full scale research,You throw all your resources and efforts to make your product the best fit possible. It will help in a long run... probably.
+P4,Essential prototype,This prototipe will just show that your idea works. It is ugly. It is buggy. But it proves the very basic concept.
+P5,Service prototype,"This isn't a technical prototype. You have your landing page up and running, and you should do everything else by hand with every client."
+P6,Technical prototype,"Now you know, that everything is working on the technical side. User experience? Never heard about this."
+P7,Product MVP,This MVP proves everything and you can ship it to selected audience. It is well designed. Well built. And it took time and effort to make it this early.
+P8,Mission only,Now your crew knows why are you doing what you are doing.
+P9,Values and Strategy,Values will help your team to make important decisions. Strategy will navigate them on which decisions they should make.
+P10,Values and Mission,Values will help your team to make important decisions. Mission will give them purpose to make these decisions.
+P11,"Values, Mission and Strategy","You have done it all. Now your team knows why, how, and which decisions they should make. It invokes confidence."
+P12,Internal testing,Your team and friends are enough to test your product. There is no need to gather the audience.
+P13,Medium focus group testing,Your testing group consists of a few dozens of people both from your audience and new ones. It will help to catch criticals in your product.
+P14,Real-world testing,It is relatively good idea to just put your product online and acquire some users to simply use it. If you are ready to rapidly fix all appearing problems.
+P15,Cascade testing with user groups,"Full-scale testing with several stages, each bigger. You have prepared and made it all"
+P16,Website building,"You definitely need a website. Anything else? Probaply, not."
+P17,Social media setup,Who needs a website when you can make it all with a proper social media account?
+P18,Website and Social Media,"It is often easier to gather audience via social media, but they should be landed somewhere."
+P19,Full marketing commitment,"Social media, website, community hub, press releases, and contacts with influencers. You should have it all to succeed."
+P20,Single server,Simple backand will be more then enough. So why bother and spend additional money on an ifrastructure? What could possibly go wrong?
+P21,Cloud infrastructure,"Why should we bother to make our own server if we can use a cloud? It is a little bit more expensive, but definitely much more convenient."
+P22,Multiple servers,We know how to make it on our own with all the redundancy we need to provide a consistent service to our clients.
+P23,DevOPS team with an infrastructure,Infrastructure needs to be carfully planned and maintained. So we need to hire a DevOPS team to help use make this project.
+P24,Self application,Just prepare all the documents and send it according to instructions on a DPG website.
+P25,Contact DPG office to assist,"We can make it with the DPG office, if they are able to help."
+P26,Address SDG relevance only,You have checked if your product is SDG relevant or not. If it is - so why bother? It will work anyway.
+P27,DPG indicator checklist,"You have your checklist, so you go thugh all 9 indicators and prepare properly your application."
+P28,Release marketing campaign,Your team is fully focused on a marketing campaign for the release. The technical side of things is not in focus.
+P29,Release event,Just throw a release event to attract an audience. They will watch the stream and then they will use your product.
+P30,Some release preparations,"You clearly have not enough time to make it all, but you can address the majore issues and prepare the campaign on a decent level."
+P31,Full scale release preparations,"Your team is working on the release, giving attention to everything. It will take time. But since you have one, you can afford it."
+P32,Essential support only,"We don't have enough resources for the full scale support, so we will do only bare essentials."
+P33,Phone and email customer support,We will conduct a customer support via both phone and email.
+P34,Support with LiveOPS,"We will not only make a support up and running, but also establish regular events and activities for our clients (LiveOPS)."
+P35,Outsourced support,We no need our team to make a customer support. Let's hire an outsource company to make it for us!
+P36,Investigate the First Cases,Gather public reports of the strange illness without revealing patients' identities.
+P37,Build a Secure Workspace,Give early research partners a safe place to work together.
+P38,Find Research Partners,Find labs and public health teams that can help check the information.
+P39,Share an Early Update,Tell people what we know so far and what still needs to be checked.
+P40,Build a Sequence Archive,Store public genetic sequences and keep track of changes.
+P41,Create a Data Checklist,"Make sure each record includes its source, sample date and limitations."
+P42,Write a Research Guide,Help new researchers get started with the platform.
+P43,Get an Independent Review,Ask outside experts to check the quality of the uploaded data.
+P44,Track Vaccine Research,Follow public updates on vaccine development without ranking how well vaccines work.
+P45,Share Analysis Tools,Publish analysis scripts and test data so others can repeat the work.
+P46,Partner with Universities,Help smaller labs get access to shared research tools.
+P47,Set Data Sharing Rules,"Explain how consent, credit and data sharing should be handled."
+P48,Prepare for More Users,Get the platform ready for researchers joining from around the world.
+P49,Label Research Findings,Show which studies have been independently reviewed and which are still preprints.
+P50,Translate Research Notes,Make important non-clinical guidance easier to understand in different languages.
+P51,Keep the Team Connected,Help your team keep working together while everyone works remotely.
+P52,Show Where the Money Goes,Let the public see how grant money is spent on the platform.
+P53,Keep Research Independent,Set rules to stop sponsors from controlling what research gets published.
+P54,Cut Hosting Costs,Find a cheaper way to run the platform without making it less reliable.
+P55,Let Researchers Vote,Ask researchers which useful tools they want your team to build next.
+P56,Build a Safe Trial Registry,Link to public trial records without revealing who took part.
+P57,Check Access Permissions,Review who can access sensitive research areas.
+P58,Create a Shared Data Dictionary,Agree on common terms for study data that does not identify participants.
+P59,Welcome More Research Centers,Help new research centers learn how to share data safely.
+P60,Report Possible Safety Concerns,Send potential safety concerns to qualified trial teams for review.
+P61,Keep a Record of Changes,Track who accesses or changes sensitive research records.
+P62,Build a Review Network,Bring independent experts together to review findings without jumping to conclusions.
+P63,Explain Uncertain Findings,Help people understand that an event after vaccination is not necessarily caused by the vaccine.
+P64,Compare Trial Results,Compare published trial summaries and flag differences that still need explaining.
+P65,Help Others Repeat the Research,Give researchers tools to repeat analyses they are allowed to access.
+P66,Prepare Evidence for Review,Create evidence summaries that authorized reviewers can trace back to their sources.
+P67,Build a Public Results Dashboard,Show verified results along with their dates and limitations.
+P68,Map Vaccine Access,Use public data to show where people have limited access to vaccines.
+P69,Improve Cold Chain Reporting,Publish shared data standards for reporting vaccine transport and storage.
+P70,Track Fair Distribution,Help organizations compare how fairly vaccines are distributed.
+P71,Plan the Platform's Future,"Set long-term rules to keep the platform open, maintained and accountable after the crisis."
